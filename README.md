@@ -43,7 +43,7 @@ A dedicated surface for mouse-and-keyboard gaming.
 4. Add FlowPad to Quick Settings.
 5. Let's flow.
 
-No root. No Shizuku. No ads.
+No root. No ads. 
 
 ## Beta testing
 
